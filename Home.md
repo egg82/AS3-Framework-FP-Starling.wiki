@@ -244,7 +244,7 @@ Patterns:
 
 Advanced (Specific Packages):
 
-* egg82.base
+* [[egg82.base|Package---egg82.base]]
 * egg82.custom
 * egg82.engines
 * egg82.enums
