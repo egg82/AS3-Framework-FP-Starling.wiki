@@ -61,6 +61,6 @@ Just what it says- This is a basic Sprite (like Flash's) - this contains all of 
 No example needed. Create a new class and extend this one. Voila!
 
 ## BaseState
-This is a basic state for the main [[state engine|egg82.engines]] - This container helps you hold everything you need for each screen/frame/state/whatever you want to call it.
+This is a basic state for the main [[state engine|Package---egg82.engines]] - This container helps you hold everything you need for each screen/frame/state/whatever you want to call it.
 
 No example needed. Create a new class and extend this one. Voila!
