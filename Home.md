@@ -1,7 +1,7 @@
 ## Why use this framework?
 It will help you to understand [patterns](http://gameprogrammingpatterns.com/contents.html) and will force you to utilize them in your code, making for an overall-better game.  
-If your already understand patterns, it contains useful utilities for general game design and a bunch of pre-built basic patterns.  
-The code is also fairly efficient, even utilizing a few lesser-known techniques for performance optimization.
+If you already understand patterns, it contains useful utilities for general game design and a bunch of pre-built basic patterns.  
+The code is also fairly efficient; it utilizes a few lesser-known techniques for performance optimization. I won't pretend I'm an optimization god, but it's still solid.
 
 ## Warning
 This framework contains a CPU and Memory handicap - when you build your game in debug mode it will actively consume a fair portion of your CPU and memory. This is by design, though it will **not** happen when built in release mode.  
@@ -202,8 +202,6 @@ Main.as:
 		 * ...
 		 * @author Alex
 		 */
-		
-		[Frame(factoryClass = 'Preloader')]
 		
 		public class Main extends Sprite {
 			//vars
